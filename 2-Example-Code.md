@@ -23,6 +23,9 @@ client.on('marketDepth', onMarketDepth, 'ESM5');
 Your onMarketUpdate could look something like this:
 ```js
 function onMarketUpdate(message) {
-
+	var quote = client.getMarketState().getQuute(message.symbol);
+	console.log(quote);
 }
 ```
+See more about the [message](Object%3A-Message) object. But the _real_ information you
+want is located in the [MarketState](Object%3A-MarketState) and [MarketState.Quote](Object%3A-MarketState.Quote) objects.
