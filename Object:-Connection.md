@@ -7,7 +7,7 @@ Connects to the given server with username and password.
 Forces a disconnect from the server
 
 ##getMarketState()
-returns the [MarketState](Object:-MarketState) object.
+returns the [MarketState](Object%3A-MarketState) object.
 
 ##getPassword()
 returns the password
