@@ -1,45 +1,42 @@
 The Connection object contains the following publicly accessible fields and methods:
 
-connect(server, username, password)
--
+##connect(server, username, password)
 Connects to the given server with username and password.
 
-disconnect()
--
+##disconnect()
 Forces a disconnect from the server
 
-getMarketState()
--
+##getMarketState()
 returns the MarketState object.
 
-getPassword()
--
+##getPassword()
 returns the password
 
-getUsername()
--
+##getUsername()
 returns the username
 
-off(event, handler)
--
+##off(event, handler)
 Unregisters an event handler for a given event. (see on)
 
-on(event, handler [,options])
--
+##on(event, handler [,options])
 Registers an event handler for a given event.  Events that are supported:
   event, marketDepth, marketUpdate, timestamp
 ```js
 on('timestamp', function(timestamp) {
-}
+	// timestamp is a Date object
+	console.log('Timestamp: ' + timestamp);
+});
 
+on(
+	'marketUpdate',
+	function(message) {
+		console.log(message);
+	},
+	'AAPL'
+)
+```
 
-
-
-connect : connect,
-        disconnect : disconnect,
-        getMarketState : getMarketState,
-        getPassword : getPassword,
-        getUsername : getUsername,
-        off: off,
-        on : on,
-        requestSymbols : requestSymbols    
+##requestSymbols(symbols)
+```js
+	client.requestSymbols(['AAPL', 'GOOG', 'TSLA']);
+```
