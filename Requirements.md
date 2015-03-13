@@ -1,0 +1,1 @@
+The API requires jquery. It has been tested with both versions 1.11.2 and 2.0.3. Inherently, nothing should break with future versions of jquery.
