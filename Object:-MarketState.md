@@ -7,9 +7,11 @@ The MarketState object contains the following publicly accessible fields and met
 ###getBook(symbol)
 returns the Book / Market Depth object for a given symbol
 
+###getCumulativeVolume(symbol, callback)
+Invokes the callback(profile) with the [MarketState.CumulativeVolume](Object%3A-MarketState.CumulativeVolume) for a given symbol. If the object exists in the cache, the operation is synchronous. If the object does not exist in the cache, the operation is asynchronous. That said, the asynchronous operation will not complete until a subscription has been established ([Connection.on](Object%3A-Connection.on).
+
 ###getProfile(symbol, callback)
-Calls the callback(profile) with the [MarketState.Profile](Object%3A-MarketState.Profile) for a given symbol. This is asychronous because this
-call will try to load the Profile from a json service if the data doesn't exist in memory.
+Invokes the callback(profile) with the [MarketState.Profile](Object%3A-MarketState.Profile) for a given symbol. The invocation could be synchronous or asynchronous.
 
 ###getQuote(symbol)
 returns the [MarketState.Quote](Object%3A-MarketState.Quote) object for the given symbol
