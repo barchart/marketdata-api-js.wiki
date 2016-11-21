@@ -4,23 +4,28 @@ The Connection object contains the following publicly accessible fields and meth
 Connects to the given server with username and password.
 
 ##disconnect()
-Forces a disconnect from the server
+Forces a disconnect from the server.
 
 ##getMarketState()
-returns the [MarketState](Object%3A-MarketState) object.
+Returns the [MarketState](Object%3A-MarketState) object.
 
 ##getPassword()
-returns the password
+Returns the password.
 
 ##getUsername()
-returns the username
+Returns the username.
 
 ##off(event, handler)
 Unregisters an event handler for a given event (see [Connection.on](Object%3A-Connection#onevent-handler-options) function).
 
 ##on(event, handler [,options])
-Registers an event handler for a given event.  Events that are supported:
-  event, marketDepth, marketUpdate, cumulativeVolume, timestamp
+Registers an event handler for a given event. The following events are supported:
+
+* marketDepth -- notification for changes to the order book
+* marketUpdate -- notification for changes to the quote object
+* cumulativeVolume -- notification for changes to volume totals (grouped by price level)
+* timestamp -- notification of server time updates (once per second)
+
 ```js
 on('timestamp', function(timestamp) {
 	// timestamp is a Date object
