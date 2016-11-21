@@ -16,7 +16,7 @@ returns the password
 returns the username
 
 ##off(event, handler)
-Unregisters an event handler for a given event. (see on)
+Unregisters an event handler for a given event (see [Connection.on](Object%3A-Connection#onevent-handler-options) function).
 
 ##on(event, handler [,options])
 Registers an event handler for a given event.  Events that are supported:
