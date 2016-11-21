@@ -20,7 +20,7 @@ Unregisters an event handler for a given event. (see on)
 
 ##on(event, handler [,options])
 Registers an event handler for a given event.  Events that are supported:
-  event, marketDepth, marketUpdate, timestamp
+  event, marketDepth, marketUpdate, cumulativeVolume, timestamp
 ```js
 on('timestamp', function(timestamp) {
 	// timestamp is a Date object
