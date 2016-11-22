@@ -1,3 +1,5 @@
+##Barchart.RealtimeData.Connection
+
 The Connection function can be accessed via the global variable:
 
 ```js
