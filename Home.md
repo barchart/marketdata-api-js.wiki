@@ -9,6 +9,6 @@ The API is designed to be developer friendly, to easily deliver data to your web
 The core namespace is Barchart.RealtimeData.
 
 The main objects are:
-* [Barchart.RealtimeData.Connection](Object%3A-Connection)
-* [Barchart.RealtimeData.MarketState](Object%3A-MarketState)
-* [Barchart.RealtimeData.MarketState.Quote](Object%3A-MarketState.Quote)
+* [Barchart.RealtimeData.Connection](Barchart.RealtimeData.Connection)
+* [Barchart.RealtimeData.MarketState](Barchart.RealtimeData.MarketState)
+* [Barchart.RealtimeData.MarketState.Quote](Barchart.RealtimeData.MarketState.Quote)
