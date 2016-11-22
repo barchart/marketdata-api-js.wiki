@@ -1,10 +1,10 @@
-The Connection function can be accessed via the global variable, as follows:
+The Connection function can be accessed via the global variable:
 
 ```js
 var Connection = Barchart.RealtimeData.Connection;
 ```
 
-The Connection function should be invoked as a constructor, as follows.
+The Connection function should be invoked as a constructor:
 
 ```js
 var connection = new Barchart.RealtimeData.Connection();
