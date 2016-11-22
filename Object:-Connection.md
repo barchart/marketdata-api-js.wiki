@@ -28,17 +28,12 @@ Registers an event handler for a given event. The following events are supported
 
 ```js
 on('timestamp', function(timestamp) {
-	// timestamp is a Date object
-	console.log('Timestamp: ' + timestamp);
+	console.log('Timestamp: ' + timestamp); // timestamp is a Date object
 });
 
-on(
-	'marketUpdate',
-	function(message) {
-		console.log(message);
-	},
-	'AAPL'
-)
+on('marketUpdate', function(message) {
+	console.log(message);
+}, 'AAPL'));
 ```
 
 ##requestSymbols(symbols)
