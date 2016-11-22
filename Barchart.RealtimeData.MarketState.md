@@ -2,7 +2,7 @@
 
 The MarketState object is, in effect, the in-memory database for all of the market data that is streaming into the app. All messages are parsed and processed, and the MarketState object stores the current state of the market. This includes trade data such as last price, open, high, low, volume, etc., level 1 data (top of book), as well as market depth data.
 
-After instantiating a Connection and connecting, access the MarketState singleton, as follows:
+Access the MarketState singleton, from the Connection instance, as follows:
 
 ```js
 var client = new Barchart.RealtimeData.Connection();
