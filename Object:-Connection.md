@@ -27,11 +27,17 @@ Registers an event handler for a given event. The following events are supported
 * timestamp -- notification of server time updates (once per second)
 
 ```js
-on('timestamp', function(timestamp) {
+var handleTimestamp = function(timestamp) {
 	console.log('Timestamp: ' + timestamp); // timestamp is a Date object
-});
+};
 
-on('marketUpdate', function(message) {
+// Begin observing the "timestamp" event.
+client.on('timestamp', handleTimestamp);
+ 
+// Stop observing the "timestamp" event.
+client.off('timestamp', handleTimestamp);
+
+client.on('marketUpdate', function(message) {
 	console.log(message);
 }, 'AAPL'));
 ```
