@@ -7,5 +7,5 @@
     * [Connection](Barchart.RealtimeData.Connection)
     * [MarketState](Barchart.RealtimeData.MarketState)
         * [CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume)
-        * [Profile](Barchart.RealtimeData.Connection.MarketState.Profile)
-        * [Quote](Barchart.RealtimeData.Connection.MarketState.Quote)
+        * [Profile](Barchart.RealtimeData.MarketState.Profile)
+        * [Quote](Barchart.RealtimeData.MarketState.Quote)
