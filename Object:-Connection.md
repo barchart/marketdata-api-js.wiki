@@ -30,6 +30,7 @@ Registers an event handler for a given event. The following events are supported
 * marketUpdate -- notification for changes to the quote object
 * cumulativeVolume -- notification for changes to volume totals (grouped by price level)
 * timestamp -- notification of server time updates (once per second)
+* events -- network events pertaining to the state of the Connection instance
 
 ```js
 var handleTimestamp = function(timestamp) {
