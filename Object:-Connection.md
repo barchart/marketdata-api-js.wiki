@@ -3,6 +3,11 @@ The Connection object contains the following publicly accessible fields and meth
 ##connect(server, username, password)
 Connects to the given server with username and password.
 
+```js
+var client = new Barchart.RealtimeData.Connection();
+client.connect('your-assigned-server.barchart.com', 'your-username', 'your-password');
+```
+
 ##disconnect()
 Forces a disconnect from the server.
 
