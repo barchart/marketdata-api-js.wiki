@@ -1,4 +1,4 @@
-##Quote
+##Barchart.RealtimeData.MarketState.Quote
 
 ###askPrice
 The best ask (offer) price. (Top of book)
