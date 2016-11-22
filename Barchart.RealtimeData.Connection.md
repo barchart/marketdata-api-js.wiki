@@ -1,4 +1,16 @@
-The Connection object contains the following publicly accessible fields and methods:
+The Connection function can be accessed via the global variable, as follows:
+
+```js
+var Connection = Barchart.RealtimeData.Connection;
+```
+
+The Connection function should be invoked as a constructor, as follows.
+
+```js
+var connection = new Barchart.RealtimeData.Connection();
+```
+
+An instance of the Connection function has the following publicly accessible fields and methods:
 
 ##connect(server, username, password)
 Connects to the given server with username and password.
