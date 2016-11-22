@@ -26,7 +26,7 @@ client.connect('qsws-us-e-01.aws.barchart.com', 'yourUsername', 'yourPassword');
 Forces a disconnect from the server.
 
 ##getMarketState()
-Returns the [MarketState](Object%3A-MarketState) object.
+Returns the [MarketState](Barchart.RealtimeData.MarketState) object.
 
 ##getPassword()
 Returns the password.
@@ -35,7 +35,7 @@ Returns the password.
 Returns the username.
 
 ##off(event, handler)
-Unregisters an event handler for a given event (see [Connection.on](Object%3A-Connection#onevent-handler-options) function).
+Unregisters an event handler for a given event (see [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function).
 
 ##on(event, handler [,options])
 Registers an event handler for a given event. The following events are supported:
