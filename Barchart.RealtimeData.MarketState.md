@@ -17,13 +17,13 @@ The MarketState object contains the following publicly accessible fields and met
 Returns the Book (i.e. Market Depth) object for a given symbol.
 
 ###getCumulativeVolume(symbol, callback)
-Invokes the callback with the [MarketState.CumulativeVolume](Object%3A-MarketState.CumulativeVolume) for a given symbol. If the object exists in the cache, the operation is synchronous. If the object does not exist in the cache, the operation is asynchronous. That said, the asynchronous operation will not complete until a subscription to the "cumulativeVolume" event has been established via the [Connection.on](Object%3A-Connection#onevent-handler-options) function.
+Invokes the callback with the [MarketState.CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume) for a given symbol. If the object exists in the cache, the operation is synchronous. If the object does not exist in the cache, the operation is asynchronous. That said, the asynchronous operation will not complete until a subscription to the "cumulativeVolume" event has been established via the [Connection.on](Object%3A-Connection#onevent-handler-options) function.
 
 ###getProfile(symbol, callback)
-Invokes the callback with the [MarketState.Profile](Object%3A-MarketState.Profile) for a given symbol. The invocation could be synchronous or asynchronous.
+Invokes the callback with the [MarketState.Profile](Barchart.RealtimeData.MarketState.Profile) for a given symbol. The invocation could be synchronous or asynchronous.
 
 ###getQuote(symbol)
-Returns the [MarketState.Quote](Object%3A-MarketState.Quote) object for the given symbol.
+Returns the [MarketState.Quote](Barchart.RealtimeData.MarketState.Quote) object for the given symbol.
 
 ###getTimestamp()
 Returns the latest server timestamp beacon received.
