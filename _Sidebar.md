@@ -4,7 +4,7 @@
     * [Required Proxies](Required-Proxies)
     * [Example Code](Example-Code)
 1. Objects
-    * [Connection](Required-Includes)
+    * [Connection](Connection)
     * [MarketState](Required-Includes)
         * [CumulativeVolume](Required-Includes)
         * [Profile](Required-Includes)
