@@ -4,8 +4,8 @@
     * [Required Proxies](Required-Proxies)
     * [Example Code](Example-Code)
 1. Objects
-    * [Connection](Connection)
-    * [MarketState](Required-Includes)
-        * [CumulativeVolume](Required-Includes)
-        * [Profile](Required-Includes)
-        * [Quote](Required-Includes)
+    * [Connection](Barchart.RealtimeData.Connection)
+    * [MarketState](Barchart.RealtimeData.MarketState)
+        * [CumulativeVolume](Barchart.RealtimeData.Connection.CumulativeVolume)
+        * [Profile](Barchart.RealtimeData.Connection.Profile)
+        * [Quote](Barchart.RealtimeData.Connection.Quote)
