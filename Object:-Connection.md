@@ -5,7 +5,7 @@ Connects to the given server with username and password.
 
 ```js
 var client = new Barchart.RealtimeData.Connection();
-client.connect('your-assigned-server.barchart.com', 'your-username', 'your-password');
+client.connect('qsws-us-e-01.aws.barchart.com', 'yourUsername', 'yourPassword');
 ```
 
 ##disconnect()
