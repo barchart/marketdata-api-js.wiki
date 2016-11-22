@@ -9,7 +9,7 @@ var Connection = Barchart.RealtimeData.Connection;
 The Connection function should be invoked as a constructor:
 
 ```js
-var connection = new Barchart.RealtimeData.Connection();
+var client = new Barchart.RealtimeData.Connection();
 ```
 
 An instance of the Connection function has the following publicly accessible fields and methods:
