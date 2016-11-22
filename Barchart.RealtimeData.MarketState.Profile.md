@@ -1,6 +1,6 @@
 ##Barchart.RealtimeData.MarketState.Profile
 
-Holds the profile information for a given instrument.
+An instrument definition (e.g. name, listing exchange, etc).
 
 ###Profile(symbol, name, exchange, unitCode, pointValue, tickIncrement)
 Constructor. Mostly used internally. This will construct the object and store it in the local cache.
