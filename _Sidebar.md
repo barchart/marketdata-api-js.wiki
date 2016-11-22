@@ -2,4 +2,4 @@
 1. Getting Started
     * [Required Includes](Required-Includes)
     * [Required Proxies](Required-Proxies)
-    * [Example Code](3.-Example-Code)
+    * [Example Code](Example-Code)
