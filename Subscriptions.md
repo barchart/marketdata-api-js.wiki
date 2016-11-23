@@ -1,6 +1,6 @@
 ##Subscriptions
 
-Subscriptions to data feeds can be established with the [Connection.on](Object%3A-Connection#onevent-handler-options) function.
+Subscriptions to data feeds can be established with the [Connection.on](Object%3A-Connection#onevent-handler-options) function and dropped using the [Connection.off](Object%3A-Connection#offevent-handler-options) function.
 
 ##Quotes
 
