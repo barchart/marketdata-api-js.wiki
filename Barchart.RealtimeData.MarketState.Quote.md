@@ -1,6 +1,8 @@
 ##Barchart.RealtimeData.MarketState.Quote
 
-The [MarketState](Barchart.RealtimeData.MarketState) singleton maintains one Quote instance per symbol. Each quote instance has the following properties:
+The [MarketState](Barchart.RealtimeData.MarketState) singleton maintains one Quote instance per symbol. You can observe changes to a quote instance by using the Connection.on function.
+
+Each quote instance has the following properties:
 
 ###askPrice
 The best ask (offer) price. (Top of book)
@@ -41,7 +43,7 @@ The last feed message that updated this object
 ###mode
 * R if realtime
 * S if realtime snapshot
-* I if delayed
+* I if delayedAs the quote object changes (e.g. the bidPrice increases),  
 * D if end of day
 
 ###numberOfTrades
