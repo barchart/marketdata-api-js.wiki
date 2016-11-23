@@ -2,6 +2,8 @@
 
 A profile represents instrument definition (e.g. name, listing exchange, etc) for a symbol. This information is typically static from one day to the next.
 
+The Profile object can be used to format prices for display (see below).
+
 Each quote instance has the following properties:
 
 ###symbol
