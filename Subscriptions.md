@@ -40,6 +40,25 @@ client.on('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
 client.off('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
 ```
 
+##Timestamp
+
+Your callback will be invoked each time the server's time is updated. This occurs once per second.
+
+**Example code:**
+
+```js
+// Declare a function to handle volume changes
+var handleTimestamp = function(date) {
+	doSomethingUseful(date);
+};
+
+// Begin observing quote changes for TSLA.
+client.on('timestamp', handleTimestamp);
+ 
+// Stop observing quote changes for TSLA.
+client.off('timestamp', handleTimestamp);
+```
+
 ##Quotes
 
 This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. 
