@@ -10,8 +10,11 @@ For example, if a trade occurs, you'll receive a notification. Or, if the top of
 
 ```js
 // Declare a function to handle quote changes.
-var handleQuoteChange = function(message) {
-	console.log('Timestamp: ' + timestamp); // timestamp is a Date object
+var handleQuoteChange = function(data) {
+	var symbol = data.symbol;
+	var messasge = data.message; // raw data that triggered the update.
+
+	var quote = client.getMarketState().getQuote(symbol);
 };
 
 // Begin observing quote changes for TSLA.
