@@ -4,7 +4,7 @@ A profile represents instrument definition (e.g. name, listing exchange, etc) fo
 
 The Profile object can be used to format prices for display (see [below](Barchart.RealtimeData.MarketState.Profile#profileprototypepriceformatterfractionseparator-specialfractions)).
 
-Each quote instance has the following properties:
+Each Profile instance has the following properties:
 
 ###symbol
 The symbol for the instrument
@@ -34,15 +34,20 @@ Used to format the display of the instrument's prices
 ###year
 If the instrument is a future, this will contain the year. Otherwise, undefined.
 
+---
+
+The following functions are available each Profile instance:
+
 ##formatPrice(value)
 returns a formatted string for the given value, based on the properties set by the PriceFormatter call
 
 ---
 
-The following methods are available on the Profile prototype:
+The following functions are available on the Profile prototype:
 
 ###Profile.prototype.PriceFormatter(fractionSeparator, specialFractions)
-The default formatter is initialized with ('-', true). This means:
+
+Configures the formatter strategy. By default, formatter is initialized with ('-', true). This means:
 
 * Decimal prices will be formatted as xxx.yy
 * Fractions will be fomatted as xxx-y
