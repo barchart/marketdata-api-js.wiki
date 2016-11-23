@@ -1,4 +1,4 @@
-##Barchart.RealtimeData.MarketState
+#Barchart.RealtimeData.MarketState
 
 The MarketState object is, in effect, the in-memory database for all of the market data that is streaming into the app. All messages are parsed and processed, and the MarketState object stores the current state of the market. This includes trade data such as last price, open, high, low, volume, etc., level 1 data (top of book), as well as market depth data.
 
@@ -11,7 +11,7 @@ client.connect('qsws-us-e-01.aws.barchart.com', 'yourUsername', 'yourPassword');
 var marketState = client.getMarketState();
 ```
 
-The MarketState object contains the following publicly accessible fields and methods:
+##Instance Functions
 
 ###getBook(symbol)
 Returns the Book (i.e. Market Depth) object for a given symbol.
