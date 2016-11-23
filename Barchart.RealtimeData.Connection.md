@@ -34,9 +34,6 @@ Returns the password.
 ###getUsername()
 Returns the username.
 
-###off(event, handler)
-Unregisters an event handler for a given event (see [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function).
-
 ###on(event, handler [,options])
 Registers an event handler for a given event. The following events are supported:
 
@@ -47,6 +44,9 @@ Registers an event handler for a given event. The following events are supported
 * events -- network events pertaining to the state of the Connection instance
 
 See the [Subscriptions Page](Subscriptions) for more information and code samples.
+
+###off(event, handler)
+Unregisters an event handler for a given event (see [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function).
 
 ###requestSymbols(symbols)
 ```js
