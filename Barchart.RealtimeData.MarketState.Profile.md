@@ -1,19 +1,8 @@
 ##Barchart.RealtimeData.MarketState.Profile
 
-An instrument definition (e.g. name, listing exchange, etc).
+A profile represents instrument definition (e.g. name, listing exchange, etc) for a symbol. This information is typically static from one day to the next.
 
-###Profile(symbol, name, exchange, unitCode, pointValue, tickIncrement)
-Constructor. Mostly used internally. This will construct the object and store it in the local cache.
-
-###Profile.prototype.PriceFormatter(fractionSeparator, specialFractions)
-The default formatter is initialized with ('-', true). This means:
-* Decimal prices will be formatted as xxx.yy
-* Fractions will be fomatted as xxx-y
-
-If fractionSeparator is '.', then all prices are returned as decimals. Any other character will be used _as_ the fraction separator.
-
-specialFractions, if true, will return halves and quarters of 32nds (when applicable). Generally, this applies to interest rates. In some cases, users
-want to see prices formatted as 32nds and 1/2s instead of 64ths, even though these are mathematically equivalent.
+Each quote instance has the following properties:
 
 ###symbol
 The symbol for the instrument
@@ -45,3 +34,16 @@ If the instrument is a future, this will contain the year. Otherwise, undefined.
 
 ##formatPrice(value)
 returns a formatted string for the given value, based on the properties set by the PriceFormatter call
+
+The following methods are available on the Profile prototype:
+
+###Profile.prototype.PriceFormatter(fractionSeparator, specialFractions)
+The default formatter is initialized with ('-', true). This means:
+
+* Decimal prices will be formatted as xxx.yy
+* Fractions will be fomatted as xxx-y
+
+If fractionSeparator is '.', then all prices are returned as decimals. Any other character will be used _as_ the fraction separator.
+
+specialFractions, if true, will return halves and quarters of 32nds (when applicable). Generally, this applies to interest rates. In some cases, users
+want to see prices formatted as 32nds and 1/2s instead of 64ths, even though these are mathematically equivalent.
