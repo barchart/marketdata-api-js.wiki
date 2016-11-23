@@ -35,6 +35,8 @@ If the instrument is a future, this will contain the year. Otherwise, undefined.
 ##formatPrice(value)
 returns a formatted string for the given value, based on the properties set by the PriceFormatter call
 
+---
+
 The following methods are available on the Profile prototype:
 
 ###Profile.prototype.PriceFormatter(fractionSeparator, specialFractions)
