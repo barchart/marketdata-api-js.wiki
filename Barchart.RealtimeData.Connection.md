@@ -46,7 +46,7 @@ Registers an event handler for a given event. The following events are supported
 * timestamp -- notification of server time updates (once per second)
 * events -- network events pertaining to the state of the Connection instance
 
-See the subscriptions page for more information and code samples.
+See the [Subscriptions Page](Subscriptions) for more information and code samples.
 
 ##requestSymbols(symbols)
 ```js
