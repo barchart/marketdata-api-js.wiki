@@ -4,7 +4,7 @@ Subscriptions to data feeds can be established with the [Connection.on](Barchart
 
 ##CumulativeVolume
 
-Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketData.CumulativeVolume) instance mutates. 
+Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume) instance mutates. 
 
 Your callback will be notified when:
 
