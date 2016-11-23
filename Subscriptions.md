@@ -15,6 +15,8 @@ You callback will also be invoked when:
 
 * All price levels are reset. This happens when the market opens.
 
+**Example code:**
+
 ```js
 // Declare a function to handle volume changes
 var handleCumulativeVolumeChange = function(data) {
@@ -43,6 +45,8 @@ client.off('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
 This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. 
 
 For example, if a trade occurs, you'll receive a notification. Or, if the top of the order book changes, you'll receive a notification.
+
+**Example code:**
 
 ```js
 // Declare a function to handle quote changes.
