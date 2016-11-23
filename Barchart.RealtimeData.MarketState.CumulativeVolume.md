@@ -27,3 +27,19 @@ Finally, if 50 units are traded at $2,172.00, the cumulative volume instance wil
 |  2172.5 |    123 | 
 | 2172.75 |      0 | 
 |    2173 |    116 | 
+
+##Instance Properties
+
+###Symbol
+
+The symbol for the tracked instrument.
+
+##Instance Functions
+
+###getVolume(price)
+
+Given a price level (e.g. 2172.5) the current cumulative volume is returned (e.g. 123).
+
+###toArray()
+
+Returns an array of all price levels. This is an expensive operation. To avoid the necessity, when a subscription is first established, the handler is invoked once for each price level. Then, going forward, the handler is invoked with data specifying the price level that changed and the new cumulative volume amount.
