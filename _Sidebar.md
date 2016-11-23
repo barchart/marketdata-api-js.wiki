@@ -11,4 +11,4 @@
         * [Quote](Barchart.RealtimeData.MarketState.Quote)
 1. [Subscriptions](Subscriptions)
     * [Cumulative Volume](Subscriptions#cumulativevolume)
-    * [Quote](Subscriptions#quote)
+    * [Quote](Subscriptions#quotes)
