@@ -1,10 +1,10 @@
-##Barchart.RealtimeData.MarketState.Profile
+#Barchart.RealtimeData.MarketState.Profile
 
 A profile represents instrument definition (e.g. name, listing exchange, etc) for a symbol. This information is typically static from one day to the next.
 
 The Profile object can be used to format prices for display (see [below](Barchart.RealtimeData.MarketState.Profile#profileprototypepriceformatterfractionseparator-specialfractions)).
 
-Each Profile instance has the following properties:
+##Instance Properties
 
 ###symbol
 The symbol for the instrument
@@ -36,14 +36,14 @@ If the instrument is a future, this will contain the year. Otherwise, undefined.
 
 ---
 
-The following functions are available each Profile instance:
+##Instance Functions
 
-##formatPrice(value)
+###formatPrice(value)
 returns a formatted string for the given value, based on the properties set by the PriceFormatter call
 
 ---
 
-The following functions are available on the Profile prototype:
+##Prototype Functions
 
 ###Profile.prototype.PriceFormatter(fractionSeparator, specialFractions)
 
