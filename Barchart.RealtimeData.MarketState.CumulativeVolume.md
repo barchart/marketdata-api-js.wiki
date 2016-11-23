@@ -42,4 +42,4 @@ Given a price level (e.g. 2172.5) the current cumulative volume is returned (e.g
 
 ###toArray()
 
-Returns an array of all price levels. This is an expensive operation. To avoid the necessity, when a subscription is first established, the handler is invoked once for each price level. Then, going forward, the handler is invoked with data specifying the price level that changed and the new cumulative volume amount.
+Returns an array of all price levels. This is an expensive operation. To avoid the necessity, when a [subscription](Subscriptions#cumulativevolume) is first established, the handler is invoked once for each price level. Then, going forward, the handler is invoked with data specifying the price level that changed and the new cumulative volume amount.
