@@ -2,6 +2,43 @@
 
 Subscriptions to data feeds can be established with the [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function and dropped using the [Connection.off](Barchart.RealtimeData.Connection#offevent-handler) function.
 
+##CumulativeVolume
+
+Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketData.CumulativeVolume) instance mutates. 
+
+Your callback will be notified when:
+
+* A trade occurs (increasing the volume at a price level).
+* When a new price level is added (occurs when a trade skips over a tick increment).
+
+In both of these cases, when a new price level is added, it will always be one tick increment above previous  highest level, or one tick increment below previous lowest value.
+
+You callback will also be invoked when:
+
+* All price levels are reset. This happens when the market opens.
+
+```js
+// Declare a function to handle volume changes
+var handleCumulativeVolumeChange = function(data) {
+	var container = data.container; // The CumulativeVolume instance.
+	var event = data.event; // Either "update" or "reset"
+
+	if (event === "update") { // Volume increased at given price level
+		var price = data.price // the price level that changed.
+		var volume = data.volume // the cumulative volume traded at data.price level.
+
+		doSomethingUseful(container.symbol, price, volume);
+	} else if (event === "reset") { // State is cleared
+		var priceLevels = data.toArray(); // will be empty array, zero items.
+	}
+};
+
+// Begin observing quote changes for TSLA.
+client.on('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
+ 
+// Stop observing quote changes for TSLA.
+client.off('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
+
 ##Quotes
 
 This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. 
