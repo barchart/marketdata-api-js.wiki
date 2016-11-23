@@ -6,22 +6,17 @@ Subscriptions to data feeds can be established with the [Connection.on](Barchart
 
 This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. 
 
-For example, if a trade occurs, you'll receive a notification (the volume property will increase and the lastPrice property may change). Or, if the top of the order book changes, you'll receive a notification (the bid/ask, price/size properties will change).
+For example, if a trade occurs, you'll receive a notification. Or, if the top of the order book changes, you'll receive a notification.
 
 ```js
-// Subscribe to quote changes for TSLA
-
-var handleTimestamp = function(timestamp) {
+// Declare a function to handle quote changes.
+var handleQuoteChange = function(message) {
 	console.log('Timestamp: ' + timestamp); // timestamp is a Date object
 };
 
-// Begin observing the "timestamp" event.
-client.on('timestamp', handleTimestamp);
+// Begin observing quote changes for TSLA.
+client.on('marketUpdate', handleQuoteChange, 'TSLA');
  
-// Stop observing the "timestamp" event.
-client.off('timestamp', handleTimestamp);
-
-client.on('marketUpdate', function(message) {
-	console.log(message);
-}, 'AAPL'));
+// Stop observing quote changes for TSLA.
+client.off('marketUpdate', handleQuoteChange, 'TSLA');
 ```
