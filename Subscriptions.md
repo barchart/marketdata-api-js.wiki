@@ -36,6 +36,7 @@ client.on('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
  
 // Stop observing quote changes for TSLA.
 client.off('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
+```
 
 ##Quotes
 
