@@ -1,10 +1,10 @@
-##Subscriptions
+#Subscriptions
 
 Subscriptions to data feeds can be established with the [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function and dropped using the [Connection.off](Barchart.RealtimeData.Connection#offevent-handler) function.
 
 ##Quotes
 
-This is the most common subscription. Your callback will be invoked each time a the Quote instance mutates. For example, if a trade occurs, you'll receive a notification; or, if the top of book changes, you'll receive a notification.
+This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. For example, if a trade occurs, you'll receive a notification (the volume property will increase). Or, if the top of the order book changes, you'll receive a notification (the bid/ask, price/size properties will change).
 
 ```js
 // Subscribe to quote changes for TSLA
