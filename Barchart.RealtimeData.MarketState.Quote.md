@@ -13,9 +13,10 @@ The best bid price (Top of book)
 The best bid size (Top of book)
 
 ###day
-The day code
+The day of the month, represented as a single character ('1'=1st, '2'=2nd, '0'=10th, 'A='11th)
 
 ###dayNum
+The day of the month.
 
 ###highPrice
 The highest price of the day. (Usually the _highest trade_ of the day.)
