@@ -34,14 +34,10 @@ Used to format the display of the instrument's prices
 ###year
 If the instrument is a future, this will contain the year. Otherwise, undefined.
 
----
-
 ##Instance Functions
 
 ###formatPrice(value)
 returns a formatted string for the given value, based on the properties set by the PriceFormatter call
-
----
 
 ##Prototype Functions
 
