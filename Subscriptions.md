@@ -4,9 +4,7 @@ Subscriptions to data feeds can be established with the [Connection.on](Barchart
 
 ##CumulativeVolume
 
-Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume) instance mutates. 
-
-Your callback will be notified when:
+Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume) instance mutates. That is, when:
 
 * A trade occurs (increasing the volume at a price level).
 * When a new price level is added (occurs when a trade skips over a tick increment).
