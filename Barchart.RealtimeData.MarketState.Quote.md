@@ -58,6 +58,7 @@ Yesterday's closing/settlement price.
 The session on which the last trade happened. This is very exchange specific.
 
 ###settlementPrice
+The settlement price.
 
 ###symbol
 The symbol
@@ -76,6 +77,7 @@ The size of the last trade
 
 ###volume
 The volume for the day. (Total number of shares or contracts traded.)
+
 ###vwap1
 Volume weighted average price, which the exchange provides, if available
 
