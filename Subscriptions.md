@@ -15,6 +15,8 @@ var handleQuoteChange = function(data) {
 	var message = data.message; // raw data that triggered the update.
 
 	var quote = client.getMarketState().getQuote(symbol);
+
+	doSomethingUseful(quote);
 };
 
 // Begin observing quote changes for TSLA.
