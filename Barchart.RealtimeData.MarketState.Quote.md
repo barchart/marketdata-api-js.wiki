@@ -1,5 +1,7 @@
 ##Barchart.RealtimeData.MarketState.Quote
 
+The [Market State](Barchart.RealtimeData.MarketState) singleton maintains one Quote instance per symbol. Each quote instance has the following properties:
+
 ###askPrice
 The best ask (offer) price. (Top of book)
 
