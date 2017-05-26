@@ -1,89 +1,89 @@
-#Barchart.RealtimeData.MarketState.Quote
+# Barchart.RealtimeData.MarketState.Quote
 
 The [MarketState](Barchart.RealtimeData.MarketState) singleton maintains one Quote instance per symbol. You can observe changes to a quote instance by using the [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function.
 
-##Instance Properties
+## Instance Properties
 
-###askPrice
+### askPrice
 The best ask (offer) price. (Top of book)
 
-###askSize
+### askSize
 The best ask (offer) size (Top of book)
 
-###bidPrice
+### bidPrice
 The best bid price (Top of book)
 
-###bidSize
+### bidSize
 The best bid size (Top of book)
 
-###day
+### day
 The day of the month, represented as a single character ('1'=1st, '2'=2nd, '0'=10th, 'A='11th)
 
-###dayNum
+### dayNum
 The day of the month.
 
-###highPrice
+### highPrice
 The highest price of the day. (Usually the _highest trade_ of the day.)
 
-###flag
+### flag
 Any flags associated with the quote, such as 's' for settled
 
-###lastPrice
+### lastPrice
 The last price of the quote
 
-###lastUpdate
+### lastUpdate
 The time the quote was last updated
 
-###lowPrice
+### lowPrice
 The lowest price of the day. (Usually the _lowest trade_ of the day.)
 
-###message
+### message
 The last feed message that updated this object
 
-###mode
+### mode
 * R if realtime
 * S if realtime snapshot
 * I if delayedAs the quote object changes (e.g. the bidPrice increases),  
 * D if end of day
 
-###numberOfTrades
+### numberOfTrades
 The number of trades that have occured today
 
-###openInterest
+### openInterest
 Applies to futures, this is the number of contracts that exist, also known as the open interest.
 
-###openPrice
+### openPrice
 The price of the open for the day. (Usually the _first trade_ of the day.)
 
-###previousPrice
+### previousPrice
 Yesterday's closing/settlement price.
 
-###session
+### session
 The session on which the last trade happened. This is very exchange specific.
 
-###settlementPrice
+### settlementPrice
 The settlement price.
 
-###symbol
+### symbol
 The symbol
 
-###ticks
+### ticks
 an array of the last few trades
 
-###time
+### time
 The time the last trade happened
 
-###tradePrice
+### tradePrice
 The price of the last trade
 
-###tradeSize
+### tradeSize
 The size of the last trade
 
-###volume
+### volume
 The volume for the day. (Total number of shares or contracts traded.)
 
-###vwap1
+### vwap1
 Volume weighted average price, which the exchange provides, if available
 
-###vwap2
+### vwap2
 Volume weighted average price, which Barchart provides, if available
