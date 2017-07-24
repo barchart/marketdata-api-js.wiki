@@ -1,8 +1,8 @@
-#Subscriptions
+# Subscriptions
 
 Subscriptions to data feeds can be established with the [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function and dropped using the [Connection.off](Barchart.RealtimeData.Connection#offevent-handler) function.
 
-##CumulativeVolume
+## CumulativeVolume
 
 Your callback will be invoked each time a the [CumulativeVolume](Barchart.RealtimeData.MarketState.CumulativeVolume) instance mutates. That is, when:
 
@@ -40,7 +40,7 @@ client.on('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
 client.off('cumulativeVolume', handleCumulativeVolumeChange, 'TSLA');
 ```
 
-##Timestamp
+## Timestamp
 
 Your callback will be invoked each time the server's time is updated. This occurs once per second.
 
@@ -59,7 +59,7 @@ client.on('timestamp', handleTimestamp);
 client.off('timestamp', handleTimestamp);
 ```
 
-##Quotes
+## Quotes
 
 This is the most common subscription. Your callback will be invoked each time a the [Quote](Barchart.RealtimeData.MarketData.Quote) instance mutates. 
 
