@@ -1,4 +1,4 @@
-#Barchart.RealtimeData.Connection
+# Barchart.RealtimeData.Connection
 
 The Connection function can be accessed via the global variable:
 
@@ -12,9 +12,9 @@ The Connection function should be invoked as a constructor:
 var client = new Barchart.RealtimeData.Connection();
 ```
 
-##Instance Functions
+## Instance Functions
 
-###connect(server, username, password)
+### connect(server, username, password)
 Connects to the given server with username and password.
 
 ```js
@@ -22,19 +22,19 @@ var client = new Barchart.RealtimeData.Connection();
 client.connect('qsws-us-e-01.aws.barchart.com', 'yourUsername', 'yourPassword');
 ```
 
-###disconnect()
+### disconnect()
 Forces a disconnect from the server.
 
-###getMarketState()
+### getMarketState()
 Returns the [MarketState](Barchart.RealtimeData.MarketState) object.
 
-###getPassword()
+### getPassword()
 Returns the password.
 
-###getUsername()
+### getUsername()
 Returns the username.
 
-###on(event, handler [,options])
+### on(event, handler [,options])
 Registers an event handler for a given event. The following events are supported:
 
 * marketDepth -- notification for changes to the order book
@@ -45,10 +45,10 @@ Registers an event handler for a given event. The following events are supported
 
 See the [Subscriptions Page](Subscriptions) for more information and code samples.
 
-###off(event, handler)
+### off(event, handler)
 Unregisters an event handler for a given event (see [Connection.on](Barchart.RealtimeData.Connection#onevent-handler-options) function).
 
-###requestSymbols(symbols)
+### requestSymbols(symbols)
 ```js
 	client.requestSymbols(['AAPL', 'GOOG', 'TSLA']);
 ```
