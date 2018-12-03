@@ -6,7 +6,7 @@ Access the MarketState singleton, from your Connection instance, as follows:
 
 ```js
 var client = new Barchart.RealtimeData.Connection();
-client.connect('qsws-us-e-01.aws.barchart.com', 'yourUsername', 'yourPassword');
+client.connect('wsqs-us-e.aws.barchart.com', 'yourUsername', 'yourPassword');
 
 var marketState = client.getMarketState();
 ```
