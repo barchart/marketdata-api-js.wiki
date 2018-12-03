@@ -23,7 +23,7 @@ client.on('marketDepth', onMarketDepth, 'ESM5');
 Your onMarketUpdate could look something like this:
 ```js
 function onMarketUpdate(message) {
-	var quote = client.getMarketState().getQuute(message.symbol);
+	var quote = client.getMarketState().getQuote(message.symbol);
 	console.log(quote);
 }
 ```
@@ -67,7 +67,7 @@ want is located in the [MarketState](Object%3A-MarketState) and [MarketState.Quo
         client.on('marketUpdate', onMarketUpdate, 'AAPL');
         client.on('timestamp', onTimestamp);
 
-        client.connect('qsws-us-e-01.aws.barchart.com', 'test username', 'test password');
+        client.connect('wsqs-us-e.aws.barchart.com', 'test username', 'test password');
         client.requestSymbols(['AAPL']);
     });
 </script>
