@@ -12,3 +12,4 @@
     * [Cumulative Volume](Subscriptions#cumulativevolume)
     * [Timestamp](Subscriptions#timestamp)
     * [Quote](Subscriptions#quotes)
+    * [Trades](Subscriptions#trades)
