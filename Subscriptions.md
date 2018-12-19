@@ -84,3 +84,26 @@ client.on('marketUpdate', handleQuoteChange, 'TSLA');
 // Stop observing quote changes for TSLA.
 client.off('marketUpdate', handleQuoteChange, 'TSLA');
 ```
+
+## Trades
+
+To filter for `Trade` only messages you would subscribe to the same `marketUpdate` event as `Quotes` but also switch on the message type.
+
+This is useful for plotting charts, keeping time-and-sales, etc.
+
+**Example code:**
+
+```js
+const handleTrades = (data) => {
+    if (data.type === 'TRADE'){
+        const symbol = data.symbol;
+        const price = data.tradePrice;
+        const size = data.tradeSize;
+
+        updateTimeseries(...);
+    }
+}
+
+// Begin observing trades for EXC.
+client.on('marketUpdate', handleTrades, 'EXC');
+```
