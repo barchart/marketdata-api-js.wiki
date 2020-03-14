@@ -1,6 +1,5 @@
 1. [Home](https://github.com/barchart/marketdata-api-js/wiki)
 1. Getting Started
-    * [Required Proxies](Required-Proxies)
     * [Example Code](Example-Code)
 1. Objects
     * [Connection](Barchart.RealtimeData.Connection)
