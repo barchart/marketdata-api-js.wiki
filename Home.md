@@ -1,3 +1,3 @@
 ### Documentation
 
-Complete documentation for this SDK can be found here: http://barchart.github.io/marketdata-api-js/
+Complete documentation can be found at: http://barchart.github.io/marketdata-api-js/
