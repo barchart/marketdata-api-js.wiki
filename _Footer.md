@@ -1,1 +1,0 @@
-Contact Barchart solutions@barchart.com or (866) 333-7587 to obtain a free username/password to get access to the data servers. For more information about Financial Market Data APIs, visit [Barchart Market Data](http://www.barchartmarketdata.com).
